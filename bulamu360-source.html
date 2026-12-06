@@ -3233,6 +3233,205 @@ body{background:#f7fcf9}
 @media (max-width:900px){.b3s-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto}#subscriptions.b3s{padding:52px 0}}
 </style>
 <!-- B360:SUBSTYLE:END -->
+<!-- B360:FV:START -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style id="b360-foodvibe">
+:root{--fv-ink:#16201a;--fv-ink2:#4b5650;--fv-line:#ece7df;--fv-soft:#fbf8f3;--fv-leaf:#1f7a45;--fv-tomato:#e0452b;--fv-turmeric:#f2a618;--fv-papaya:#f2884b;--fv-head:'Bricolage Grotesque','DM Sans',system-ui,sans-serif;--fv-body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+/* ---------- Type ---------- */
+html body{background:#fff!important;color:var(--fv-ink);font-family:var(--fv-body)!important}
+body>section,body>footer,body>nav,body>div:not(#b360){font-family:var(--fv-body)}
+body>section :is(p,li,label,input,select,textarea,button,a,small,span,td,th){font-family:var(--fv-body)}
+body>section :is(h1,h2,h3,h4,.sec-title,.hero-h1,.gw-head h2,.b3s-head h2,.st-head h2,.b3l-copy h2,.pc-price,.sv,.pd-name,.pay-title,.b3s-price,.b3s-top h3,.gw-hero-txt b,.pc-tier),#topnav .nav-cta{font-family:var(--fv-head)!important;letter-spacing:-.02em}
+html body>section .sec-title,html body>section h2,html body #personalised-gateways .gw-head h2,html body #b360-launch .b3l-copy h2,html body #pricing .sec-title,html body #subscriptions .b3s-head h2,html body #testimonials .st-head h2{font-weight:800!important;color:var(--fv-ink)!important;-webkit-text-fill-color:var(--fv-ink)!important;background:none!important;line-height:1.02!important;font-size:clamp(34px,4.6vw,60px)!important;text-wrap:balance}
+body>section .sec-title em,body>section h2 em{font-style:normal!important;color:var(--fv-tomato)!important;-webkit-text-fill-color:var(--fv-tomato)!important;font-family:inherit!important}
+body>section .sec-sub,body>section .sec-head p{color:var(--fv-ink2)!important;font-size:17px!important;line-height:1.6!important}
+/* labels: small, firm, with a short brush stroke instead of pills */
+body>section :is(.eyebrow,.gw-eyebrow,.b3s-eyebrow,.st-kicker,.b3l-copy small){display:inline-flex!important;align-items:center;gap:10px;background:none!important;padding:0!important;border:0!important;border-radius:0!important;color:var(--fv-tomato)!important;font:700 12.5px/1 var(--fv-body)!important;letter-spacing:.16em!important;text-transform:uppercase}
+body>section :is(.eyebrow,.gw-eyebrow,.b3s-eyebrow,.st-kicker,.b3l-copy small)::before{content:"";width:26px;height:6px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 6'%3E%3Cpath d='M1 4c4-3 8 1 12-1s8-2 12 0' fill='none' stroke='%23f2a618' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain}
+/* headings sit left on wide screens: reads like a food magazine, not a template */
+@media (min-width:900px){
+  body>section .sec-head.center,#personalised-gateways .gw-head,#subscriptions .b3s-head,#testimonials .st-head{text-align:left!important;margin-left:0!important;margin-right:auto!important;max-width:780px!important}
+  body>section .sec-head.center .sec-sub{margin-left:0!important}
+}
+/* ---------- White pages: no green, no glows ---------- */
+body>section,#subscriptions.b3s,.stats-band,#unlock-sec,#how,#pricing,#b360-launch,#personalised-gateways.gw,#testimonials,#faq,#payment,#bmi-tool{background:#fff!important;background-image:none!important}
+body>section::before,body>section::after,#subscriptions.b3s::before,.stats-band::before{display:none!important}
+#how,#subscriptions,#payment,#faq{background:var(--fv-soft)!important}
+/* ---------- Header ---------- */
+#topnav{background:rgba(255,255,255,.94)!important;backdrop-filter:blur(10px);border-bottom:1px solid var(--fv-line)!important;box-shadow:none!important}
+#topnav .nav-links>a,#topnav .nav-drop-toggle{color:var(--fv-ink)!important;font:600 14.5px var(--fv-body)!important}
+html body #topnav a.nav-cta,html body #topnav.scrolled a.nav-cta,html body nav#topnav a.nav-cta:hover{background:var(--fv-tomato)!important;color:#fff!important;border-color:var(--fv-tomato)!important;border-radius:999px!important;font-weight:700!important;box-shadow:none!important}
+#topnav .ham span{background:var(--fv-ink)!important}
+/* ---------- Hero ---------- */
+#hero{background:#fff!important;min-height:0!important;overflow:hidden}
+#hero .hero-bg-image,#hero::before,#hero::after,#hero .hero-orb{display:none!important}
+#hero .hero-grid{display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:40px;padding:124px 32px 60px!important;max-width:1284px;margin:0 auto}
+#hero .hero-grid,#hero .hero-grid>div:first-child{transform:none!important;opacity:1!important}
+#hero .hero-label{color:var(--fv-tomato)!important}
+#hero .hero-label-txt,#hero .hero-label{color:var(--fv-tomato)!important;font:700 12.5px var(--fv-body)!important;letter-spacing:.16em}
+#hero .hero-label::before,#hero .hero-label-line{background:var(--fv-turmeric)!important}
+#hero .hero-h1{color:var(--fv-ink)!important;font:800 clamp(52px,6.6vw,92px)/.95 var(--fv-head)!important;letter-spacing:-.035em!important;text-shadow:none!important;max-width:620px}
+#hero .hero-h1 em,#hero .hero-h1 i{color:var(--fv-tomato)!important;font-style:normal!important}
+#hero .hero-desc{color:var(--fv-ink2)!important;text-shadow:none!important;font-size:19px!important;max-width:540px}
+#hero .hero-bio{background:var(--fv-soft)!important;border:1px solid var(--fv-line)!important;box-shadow:none!important;backdrop-filter:none!important}
+#hero .hero-bio *{color:var(--fv-ink)!important}
+#hero .hero-btns .btn{border-radius:999px!important;font:700 15.5px var(--fv-body)!important;box-shadow:none!important}
+#hero .hero-btns .btn-g{background:var(--fv-tomato)!important;color:#fff!important;border-color:var(--fv-tomato)!important}
+#hero .hero-btns .btn-g:hover{background:#c73a22!important}
+#hero .hero-btns .btn-ghost{background:#fff!important;color:var(--fv-ink)!important;border:2px solid var(--fv-ink)!important}
+#hero .hero-btns .btn-ghost:hover{background:var(--fv-ink)!important;color:#fff!important}
+#hero .hero-trust-strip span,#hero .hero-trust-strip>*{background:#fff!important;border:1px solid var(--fv-line)!important;color:var(--fv-ink2)!important;backdrop-filter:none!important}
+#hero .hero-vis{display:none!important}
+.fv-hero-art{position:relative;aspect-ratio:1/1;width:100%;max-width:560px;justify-self:end}
+.fv-plate{position:absolute;inset:9%;border-radius:50%;box-shadow:0 40px 80px rgba(60,40,20,.18),0 0 0 14px #fff,0 0 0 15px var(--fv-line)}
+.fv-plate-img{width:100%;height:100%;border-radius:50%;background-repeat:no-repeat;animation:fvSpin 80s linear infinite}
+.fv-st{position:absolute;border-radius:50%;background-repeat:no-repeat;box-shadow:0 18px 34px rgba(60,40,20,.22),0 0 0 5px #fff;animation:fvBob 7s ease-in-out infinite}
+.fv-st-1{width:24%;aspect-ratio:1;left:-2%;top:6%;animation-delay:-1s}
+.fv-st-2{width:17%;aspect-ratio:1;right:2%;top:0;animation-delay:-3s}
+.fv-st-3{width:15%;aspect-ratio:1;right:-3%;top:46%;animation-delay:-5s}
+.fv-st-4{width:21%;aspect-ratio:1;left:2%;bottom:2%;animation-delay:-2s}
+.fv-st-5{width:16%;aspect-ratio:1;right:16%;bottom:-2%;animation-delay:-4s}
+.fv-note{position:absolute;background:#fff;color:var(--fv-ink);font:700 13px var(--fv-body);padding:9px 14px;border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,.12);white-space:nowrap;animation:fvBob 8s ease-in-out infinite}
+.fv-note::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;background:var(--fv-turmeric);vertical-align:1px}
+.fv-note b{color:var(--fv-tomato)}
+.fv-note-1{left:10%;top:36%;transform:rotate(-4deg);animation-delay:-2s}
+.fv-note-2{right:6%;bottom:22%;animation-delay:-6s}.fv-note-2::before{background:var(--fv-leaf)}
+@keyframes fvSpin{to{transform:rotate(360deg)}}
+@keyframes fvBob{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@media (max-width:899px){
+  #hero .hero-grid{grid-template-columns:1fr;padding:96px 20px 36px!important;gap:10px}
+  .fv-hero-art{order:-1;width:min(300px,78vw);justify-self:center;margin:0 auto}
+  #hero .hero-h1{font-size:clamp(44px,12vw,60px)!important}
+  .fv-note{font-size:11.5px;padding:7px 11px}
+}
+/* ---------- Food ticker (replaces the coloured buttons) ---------- */
+.fv-ticker{background:#fff;border-top:1px solid var(--fv-line);border-bottom:1px solid var(--fv-line);overflow:hidden;padding:18px 0}
+.fv-ticker-track{display:flex;align-items:center;width:max-content;animation:fvRoll 55s linear infinite}
+.fv-ticker span{font:800 clamp(22px,2.6vw,34px)/1 var(--fv-head);letter-spacing:-.02em;color:var(--fv-ink);padding:0 22px;white-space:nowrap}
+.fv-ticker span:nth-of-type(3n+2){color:var(--fv-tomato)}
+.fv-ticker span:nth-of-type(3n){color:var(--fv-leaf)}
+.fv-ticker .fv-dup{display:contents}
+.fv-ticker i{width:12px;height:12px;flex:none;border-radius:50%;background:var(--fv-turmeric)}
+@keyframes fvRoll{to{transform:translateX(-50%)}}
+/* ---------- Floating crops beside headings ---------- */
+.fv-deco{position:absolute;width:120px;aspect-ratio:1;border-radius:50%;background-repeat:no-repeat;box-shadow:0 16px 30px rgba(60,40,20,.2),0 0 0 5px #fff;animation:fvBob 7s ease-in-out infinite;pointer-events:none;z-index:0}
+.fv-d-r{right:-10px;top:30px}.fv-d-l{right:150px;top:70px;width:84px;animation-delay:-3s}
+.fv-has-deco{position:relative}
+@media (max-width:899px){.fv-deco{width:72px;top:-26px}.fv-d-l{display:none}}
+/* ---------- Toolbox ---------- */
+#personalised-gateways .gw-head{max-width:none!important;padding-right:280px}
+@media (max-width:899px){#personalised-gateways .gw-head{padding-right:80px}}
+.gw-hero::before{background:linear-gradient(100deg,rgba(18,22,20,.86) 0%,rgba(18,22,20,.55) 55%,rgba(18,22,20,.1) 100%)!important}
+.gw-hero-b .gw-hero-cta{background:var(--fv-tomato)!important}
+.gw-hero-a .gw-hero-cta{background:#fff!important;color:var(--fv-ink)!important}
+.gw-group{box-shadow:none!important;border:1px solid var(--fv-line)!important}
+.gw-group-top::before{background:linear-gradient(180deg,rgba(0,0,0,0) 20%,rgba(16,20,18,.82) 100%)!important}
+/* ---------- Numbers band: plain, big, firm ---------- */
+.stats-band{border-top:1px solid var(--fv-line);border-bottom:1px solid var(--fv-line)}
+.stats-row>div{background:none!important;box-shadow:none!important;border:0!important;border-left:1px solid var(--fv-line)!important;border-radius:0!important;padding:10px 24px!important;transform:none!important}
+.stats-row>div:first-child{border-left:0!important}
+.stats-row>div::after{display:none!important}
+.stats-row .sv{color:var(--fv-ink)!important;text-shadow:none!important;font:800 clamp(40px,4.4vw,60px)/1 var(--fv-head)!important}
+.stats-row>div:nth-child(2) .sv{color:var(--fv-tomato)!important}.stats-row>div:nth-child(3) .sv{color:var(--fv-leaf)!important}.stats-row>div:nth-child(4) .sv{color:var(--fv-turmeric)!important;font-size:clamp(28px,2.8vw,40px)!important}
+.stats-row .sl{color:var(--fv-ink)!important;font-weight:700!important}.stats-row .sl span{color:var(--fv-ink2)!important;font-weight:400!important}
+@media (max-width:760px){.stats-row>div{border-left:0!important;border-top:1px solid var(--fv-line)!important;padding:14px 6px!important}.stats-row>div:nth-child(-n+2){border-top:0!important}}
+/* ---------- How it works ---------- */
+#how .how-flow-card{background:#fff!important;box-shadow:none!important;border:1px solid var(--fv-line)!important;padding-left:96px!important}
+#how .how-flow-card::before{display:none}
+#how .how-flow-num{background:none!important;box-shadow:none!important;color:var(--hc)!important;font:800 44px/1 var(--fv-head)!important;width:auto!important;left:24px!important;top:18px!important}
+#how .how-flow-card h4{font-family:var(--fv-head)!important;font-weight:700!important;font-size:19px!important}
+#how .how-photo{box-shadow:none!important}
+/* ---------- Phone showcase ---------- */
+#b360-launch .b3l-copy h2{-webkit-text-fill-color:currentColor!important;background:none!important}
+#b360-launch .b3l-btn{background:var(--fv-tomato)!important;border-color:var(--fv-tomato)!important}
+#b360-launch .b3l-btn.ghost{background:#fff!important;color:var(--fv-ink)!important;border:2px solid var(--fv-ink)!important}
+#b360-launch .b3l-chart{box-shadow:0 20px 40px rgba(0,0,0,.08)!important;border:1px solid var(--fv-line)!important}
+/* ---------- Plans ---------- */
+#pricing .sec-title{-webkit-text-fill-color:currentColor!important}
+#pricing .pcard{box-shadow:none!important;border:1px solid var(--fv-line)!important}
+#pricing .pcard:hover{box-shadow:0 24px 50px rgba(0,0,0,.08)!important}
+#pricing .pcard:nth-child(1){--pa:#1f7a45;--pb:#1f7a45}#pricing .pcard:nth-child(2){--pa:#e0452b;--pb:#e0452b}#pricing .pcard:nth-child(3){--pa:#16201a;--pb:#16201a}
+#pricing .pcard .pc-price{font-weight:800!important}
+#pricing .pcard .pc-price .pc-cur,.b3s-price small{font:700 15px var(--fv-body)!important;letter-spacing:.06em;vertical-align:super}
+/* ---------- Subscriptions (no green block) ---------- */
+#subscriptions.b3s{color:var(--fv-ink)!important}
+.b3s-head h2,.b3s-head p,.b3s-free,.b3s-free b{color:var(--fv-ink)!important}
+.b3s-head h2 em{color:var(--fv-tomato)!important}
+.b3s-head p,.b3s-free{color:var(--fv-ink2)!important}
+.b3s-link{color:var(--fv-tomato)!important}
+.b3s-card{box-shadow:none!important;border:1px solid var(--fv-line)}
+.b3s-card.is-best{outline:2px solid var(--fv-ink)!important}
+.b3s-pantry{--sa:#1f7a45;--sb:#1f7a45}.b3s-greenwell{--sa:#e0452b;--sb:#e0452b}.b3s-banquet{--sa:#16201a;--sb:#16201a}
+/* ---------- Payment / unlock ---------- */
+#unlock-sec{background:var(--fv-soft)!important;background-image:none!important}
+#unlock-sec .sec-title,#unlock-sec .sec-sub{color:var(--fv-ink)!important}
+#unlock-sec .sec-title em{color:var(--fv-tomato)!important}
+#unlock-sec .eyebrow{color:var(--fv-tomato)!important;background:none!important}
+#unlock-sec .co-card{box-shadow:none!important;border:1px solid var(--fv-line)!important}
+#unlock-sec .co-card::before{display:none}
+#unlock-sec .btn-g,#payment .btn-g{background:var(--fv-tomato)!important;border-color:var(--fv-tomato)!important}
+#payment .pay-center{box-shadow:none!important;border:1px solid var(--fv-line)!important;background:#fff!important}
+#payment .pkg-display{background:#fff!important;background-image:none!important;border:2px solid var(--fv-ink)!important;box-shadow:none!important}
+#payment .pkg-display .pd-lbl{color:var(--fv-tomato)!important}
+#payment .pkg-display .pd-name{color:var(--fv-ink)!important;font-weight:800!important}
+#payment .pkg-display .pd-price{color:var(--fv-leaf)!important}
+#payment .pkg-display .pay-trust-row>div{background:var(--fv-soft)!important;color:var(--fv-ink2)!important;border:0!important}
+#payment :is(.pay-trust-row>div,.payment-trust-markers>*,.pay-icon-pill){filter:none}
+#pricing .pcard.best .btn,#pricing .btn-w{background:var(--fv-tomato)!important;border-color:var(--fv-tomato)!important;color:#fff!important}
+/* ---------- Big photo call-to-action keeps its photo but reads calmer ---------- */
+.lux-gallery-cta{background:linear-gradient(90deg,rgba(16,20,18,.78),rgba(16,20,18,.12)),url("assets/bulamu360/optimized/service-family-table.jpg") center/cover!important}
+.lux-gallery-cta h2{color:#fff!important;-webkit-text-fill-color:#fff!important}
+/* ---------- Stories ---------- */
+.st-sec{background:#fff!important}
+.st-card{box-shadow:none!important;border:1px solid var(--fv-line)!important;background:var(--fv-soft)!important}
+/* ---------- Buttons everywhere: firm, no glow ---------- */
+body>section .btn{box-shadow:none!important}
+body>section .btn-g,body>section .btn-w{background:var(--fv-ink)!important;color:#fff!important;border-color:var(--fv-ink)!important}
+/* ---------- Footer: ink, not green ---------- */
+body>footer{background:#16201a!important}
+/* ---------- Motion ---------- */
+.fv-rise{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.fv-rise.fv-in{opacity:1;transform:none}
+.fv-wipe{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+.fv-wipe.fv-in{clip-path:inset(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){
+  .fv-plate-img,.fv-st,.fv-note,.fv-deco,.fv-ticker-track{animation:none!important}
+  .fv-rise,.fv-wipe{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}
+}
+</style>
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function ready(fn){ if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  ready(function(){
+    // floating food crops beside headings
+    [{sel:'#personalised-gateways .gw-head',k:'passion',cls:'fv-d-r',st:'background-image:url(assets/bulamu360/optimized/template-breakfast.jpg);background-size:273% auto;background-position:90.4% 77.9%'},{sel:'#personalised-gateways .gw-head',k:'porridge',cls:'fv-d-l',st:'background-image:url(assets/bulamu360/optimized/template-breakfast.jpg);background-size:257% auto;background-position:2.7% 62.5%'},{sel:'#pricing .sec-head',k:'yogurt',cls:'fv-d-r',st:'background-image:url(assets/bulamu360/optimized/template-breakfast.jpg);background-size:257% auto;background-position:10.9% 15.5%'},{sel:'#pricing .sec-head',k:'potato',cls:'fv-d-l',st:'background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:214% auto;background-position:0% 88.9%'},{sel:'#testimonials .st-head',k:'papaya',cls:'fv-d-r',st:'background-image:url(assets/bulamu360/optimized/template-breakfast.jpg);background-size:243% auto;background-position:100% 7.1%'},{sel:'#how .sec-head',k:'avocado',cls:'fv-d-r',st:'background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:409% auto;background-position:77.2% 8%'}].forEach(function(d){
+      var host = document.querySelector(d.sel); if (!host || host.querySelector('.fv-deco.' + d.cls)) return;
+      host.classList.add('fv-has-deco');
+      var el = document.createElement('span'); el.className = 'fv-deco ' + d.cls; el.setAttribute('aria-hidden', 'true'); el.style.cssText = d.st; el.setAttribute('data-fv-speed', d.cls === 'fv-d-l' ? '-0.08' : '-0.14');
+      host.appendChild(el);
+    });
+    if (reduce || !('IntersectionObserver' in window)) return;
+    // headings, cards and photos come up as you scroll
+    var rise = 'body>section .sec-head,body>section .gw-head,body>section .b3s-head,body>section .st-head,.gw-hero,.gw-group,.how-flow-card,.pcard,.b3s-card,.stats-row>div,.b3l-copy,.b3l-chart,.st-marquee,.fq-item';
+    var wipe = '.how-photo,.faq-photo,.gw-group-top,.b3l-phone';
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('fv-in'); io.unobserve(e.target); } }); }, { threshold:.12, rootMargin:'0px 0px -6% 0px' });
+    function prep(sel, cls){ document.querySelectorAll(sel).forEach(function(el){
+      if (el.closest('#b360') || el.getBoundingClientRect().top < innerHeight * .9) return;
+      var sib = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+      el.classList.add(cls); el.style.transitionDelay = Math.min(sib, 5) * 70 + 'ms'; io.observe(el);
+    }); }
+    prep(rise, 'fv-rise'); prep(wipe, 'fv-wipe');
+    // gentle depth: food crops drift at different speeds while scrolling
+    var movers = [].slice.call(document.querySelectorAll('[data-fv-speed]')), ticking = false;
+    function move(){ ticking = false; var y = window.pageYOffset; movers.forEach(function(m){ var r = m.getBoundingClientRect(); if (r.bottom < -200 || r.top > innerHeight + 200) return; m.style.transform = 'translate3d(0,' + (y * parseFloat(m.getAttribute('data-fv-speed')) * (m.classList.contains('fv-deco') ? .4 : 1)).toFixed(1) + 'px,0)'; }); }
+    window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(move); } }, { passive:true });
+    setInterval(function(){ movers = [].slice.call(document.querySelectorAll('[data-fv-speed]')); }, 2000);
+  });
+})();
+</script>
+<!-- B360:FV:END -->
 </head>
 <body>
 
@@ -3400,6 +3599,18 @@ body{background:#f7fcf9}
         <span>Plans for individuals and families</span>
       </div>
     </div>
+<!-- B360:FVHERO:START -->
+    <div class="fv-hero-art" aria-hidden="true">
+      <div class="fv-plate" data-fv-speed="-0.06"><div class="fv-plate-img" style="background-image:url(assets/bulamu360/optimized/cta-green-table.jpg);background-size:348% auto;background-position:89.9% 72.7%"></div></div>
+      <span class="fv-st fv-st-1" data-fv-speed="-0.18" style="background-image:url(assets/bulamu360/optimized/template-breakfast.jpg);background-size:243% auto;background-position:100% 7.1%"></span>
+      <span class="fv-st fv-st-2" data-fv-speed="-0.28" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:409% auto;background-position:77.2% 8%"></span>
+      <span class="fv-st fv-st-3" data-fv-speed="-0.12" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:346% auto;background-position:98.4% 45.4%"></span>
+      <span class="fv-st fv-st-4" data-fv-speed="-0.22" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:250% auto;background-position:98% 85.7%"></span>
+      <span class="fv-st fv-st-5" data-fv-speed="-0.32" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:360% auto;background-position:0% 53.3%"></span>
+      <span class="fv-note fv-note-1">Garden greens soup</span>
+      <span class="fv-note fv-note-2">Planned around <b>your</b> body</span>
+    </div>
+<!-- B360:FVHERO:END -->
     <div class="hero-vis">
       <div class="hv hv-main">
         <div class="hv-main-top">🥗</div>
@@ -3443,7 +3654,7 @@ body{background:#f7fcf9}
 
 <!-- PERSONALISED GATEWAYS -->
 <!-- B360:JUMP:START -->
-<nav class="b3j" aria-label="Jump to"><div class="b3j-in"><div class="b3j-track"><a href="#bmi-tool" class="b3j-chip c1"><i aria-hidden="true"></i>Get my meal plan</a><a href="#b360-launch" class="b3j-chip c2" data-b360-open="diary"><i aria-hidden="true"></i>Track food free</a><a href="#personalised-gateways" class="b3j-chip c3"><i aria-hidden="true"></i>Nutrition toolbox</a><a href="#pricing" class="b3j-chip c4"><i aria-hidden="true"></i>Meal plans</a><a href="#subscriptions" class="b3j-chip c2"><i aria-hidden="true"></i>Monthly subscriptions</a><a href="#templates-section" class="b3j-chip c5" onclick="openToolSection('templates-section', event)"><i aria-hidden="true"></i>Tracking templates</a><a href="#payment" class="b3j-chip c6"><i aria-hidden="true"></i>Pay with MoMo</a><a href="#testimonials" class="b3j-chip c7"><i aria-hidden="true"></i>Client stories</a><a href="#faq" class="b3j-chip c8"><i aria-hidden="true"></i>Questions</a><span class="b3j-dup" aria-hidden="true"><a href="#bmi-tool" class="b3j-chip c1" tabindex="-1"><i aria-hidden="true"></i>Get my meal plan</a><a href="#b360-launch" class="b3j-chip c2" data-b360-open="diary" tabindex="-1"><i aria-hidden="true"></i>Track food free</a><a href="#personalised-gateways" class="b3j-chip c3" tabindex="-1"><i aria-hidden="true"></i>Nutrition toolbox</a><a href="#pricing" class="b3j-chip c4" tabindex="-1"><i aria-hidden="true"></i>Meal plans</a><a href="#subscriptions" class="b3j-chip c2" tabindex="-1"><i aria-hidden="true"></i>Monthly subscriptions</a><a href="#templates-section" class="b3j-chip c5" onclick="openToolSection('templates-section', event)" tabindex="-1"><i aria-hidden="true"></i>Tracking templates</a><a href="#payment" class="b3j-chip c6" tabindex="-1"><i aria-hidden="true"></i>Pay with MoMo</a><a href="#testimonials" class="b3j-chip c7" tabindex="-1"><i aria-hidden="true"></i>Client stories</a><a href="#faq" class="b3j-chip c8" tabindex="-1"><i aria-hidden="true"></i>Questions</a></span></div></div></nav>
+<div class="fv-ticker" aria-label="Local foods we plan with"><div class="fv-ticker-track"><span>Matooke</span><i aria-hidden="true"></i><span>Nakati</span><i aria-hidden="true"></i><span>Beans</span><i aria-hidden="true"></i><span>Dodo</span><i aria-hidden="true"></i><span>Millet porridge</span><i aria-hidden="true"></i><span>Mukene</span><i aria-hidden="true"></i><span>Avocado</span><i aria-hidden="true"></i><span>Pawpaw</span><i aria-hidden="true"></i><span>Sweet potato</span><i aria-hidden="true"></i><span>Groundnut sauce</span><i aria-hidden="true"></i><span>Passion fruit</span><i aria-hidden="true"></i><span>Tilapia</span><i aria-hidden="true"></i><span>Posho</span><i aria-hidden="true"></i><span>Pumpkin</span><i aria-hidden="true"></i><span class="fv-dup" aria-hidden="true"><span>Matooke</span><i aria-hidden="true"></i><span>Nakati</span><i aria-hidden="true"></i><span>Beans</span><i aria-hidden="true"></i><span>Dodo</span><i aria-hidden="true"></i><span>Millet porridge</span><i aria-hidden="true"></i><span>Mukene</span><i aria-hidden="true"></i><span>Avocado</span><i aria-hidden="true"></i><span>Pawpaw</span><i aria-hidden="true"></i><span>Sweet potato</span><i aria-hidden="true"></i><span>Groundnut sauce</span><i aria-hidden="true"></i><span>Passion fruit</span><i aria-hidden="true"></i><span>Tilapia</span><i aria-hidden="true"></i><span>Posho</span><i aria-hidden="true"></i><span>Pumpkin</span><i aria-hidden="true"></i></span></div></div>
 <!-- B360:JUMP:END -->
 <section id="personalised-gateways" class="gw" aria-labelledby="gw-title">
 <!-- B360:GATEWAYS:START -->
