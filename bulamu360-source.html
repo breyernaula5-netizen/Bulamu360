@@ -3300,8 +3300,11 @@ html body #topnav a.nav-cta,html body #topnav.scrolled a.nav-cta,html body nav#t
 @keyframes fvSpin{to{transform:rotate(360deg)}}
 @keyframes fvBob{0%,100%{translate:0 0}50%{translate:0 -12px}}
 @media (max-width:899px){
-  #hero .hero-grid{grid-template-columns:1fr;padding:96px 20px 36px!important;gap:10px}
-  .fv-hero-art{order:-1;width:min(300px,78vw);justify-self:center;margin:0 auto}
+  #hero .hero-grid{grid-template-columns:1fr;padding:78px 20px 32px!important;gap:10px}
+  .fv-hero-art{order:2;width:min(280px,76vw);justify-self:center;margin:18px auto 0}
+  .fv-note{display:none!important}
+  #hero .hero-grid>div:first-child{min-width:0;width:100%}
+  #hero .hero-h1,#hero .hero-desc,#hero .hero-label{margin-left:0!important;padding-left:0!important}
   #hero .hero-h1{font-size:clamp(44px,12vw,60px)!important}
   .fv-note{font-size:11.5px;padding:7px 11px}
 }
@@ -3318,7 +3321,7 @@ html body #topnav a.nav-cta,html body #topnav.scrolled a.nav-cta,html body nav#t
 .fv-deco{position:absolute;width:120px;aspect-ratio:1;border-radius:50%;background-repeat:no-repeat;box-shadow:0 16px 30px rgba(60,40,20,.2),0 0 0 5px #fff;animation:fvBob 7s ease-in-out infinite;pointer-events:none;z-index:0}
 .fv-d-r{right:-10px;top:30px}.fv-d-l{right:150px;top:70px;width:84px;animation-delay:-3s}
 .fv-has-deco{position:relative}
-@media (max-width:899px){.fv-deco{width:72px;top:-26px}.fv-d-l{display:none}}
+@media (max-width:899px){.fv-deco{display:none!important}}
 /* ---------- Toolbox ---------- */
 #personalised-gateways .gw-head{max-width:none!important;padding-right:280px}
 @media (max-width:899px){#personalised-gateways .gw-head{padding-right:80px}}
@@ -3425,7 +3428,7 @@ body>footer{background:#16201a!important}
     prep(rise, 'fv-rise'); prep(wipe, 'fv-wipe');
     // gentle depth: food crops drift at different speeds while scrolling
     var movers = [].slice.call(document.querySelectorAll('[data-fv-speed]')), ticking = false;
-    function move(){ ticking = false; var y = window.pageYOffset; movers.forEach(function(m){ var r = m.getBoundingClientRect(); if (r.bottom < -200 || r.top > innerHeight + 200) return; m.style.transform = 'translate3d(0,' + (y * parseFloat(m.getAttribute('data-fv-speed')) * (m.classList.contains('fv-deco') ? .4 : 1)).toFixed(1) + 'px,0)'; }); }
+    function move(){ ticking = false; var y = window.pageYOffset, small = innerWidth < 900; movers.forEach(function(m){ if (small) { m.style.transform = ''; return; } var r = m.getBoundingClientRect(); if (r.bottom < -200 || r.top > innerHeight + 200) return; m.style.transform = 'translate3d(0,' + (y * parseFloat(m.getAttribute('data-fv-speed')) * (m.classList.contains('fv-deco') ? .4 : 1)).toFixed(1) + 'px,0)'; }); }
     window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(move); } }, { passive:true });
     setInterval(function(){ movers = [].slice.call(document.querySelectorAll('[data-fv-speed]')); }, 2000);
   });
