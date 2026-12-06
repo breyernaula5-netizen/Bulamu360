@@ -2027,7 +2027,7 @@ section.s-parch,section.s-cream,section.s-linen,section.s-dark{padding-top:54px!
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0b4f2c">
+<meta name="theme-color" content="#ffffff">
 <!-- B360:BRAND:END -->
 <!-- B360:BRANDCSS:START -->
 <style id="b360-brand-style">
@@ -3330,6 +3330,26 @@ html body #topnav a.nav-cta,html body #topnav.scrolled a.nav-cta,html body nav#t
 .gw-hero-a .gw-hero-cta{background:#fff!important;color:var(--fv-ink)!important}
 .gw-group{box-shadow:none!important;border:1px solid var(--fv-line)!important}
 .gw-group-top::before{background:linear-gradient(180deg,rgba(0,0,0,0) 20%,rgba(16,20,18,.82) 100%)!important}
+/* tool rows: clean list with icon, title, one line, arrow (all sizes) */
+html body .gw-group .gw-row{background:#fff!important;border-radius:14px!important;transition:background .2s,transform .2s}
+html body .gw-group .gw-row:hover{background:var(--fv-soft)!important;transform:translateX(3px)}
+html body .gw-group .gw-row .gw-txt b{font:700 15.5px var(--fv-head)!important;letter-spacing:-.01em;color:var(--fv-ink)!important}
+html body .gw-group .gw-row .gw-ico{border-radius:12px!important}
+.gw-g .gw-ico{background:#e6f2ea!important;color:var(--fv-leaf)!important}
+.gw-s .gw-ico{background:#fdf1dc!important;color:#b57708!important}
+.gw-c .gw-ico{background:#fde8e3!important;color:var(--fv-tomato)!important}
+@media (max-width:760px){
+  html body .gw-groups{gap:16px!important}
+  html body .gw-group{display:block!important;border-radius:20px!important;overflow:hidden;background:#fff!important}
+  html body .gw-group .gw-group-top{height:92px!important;clip-path:none!important}
+  html body .gw-group .gw-rows{display:block!important;padding:4px 10px 8px!important}
+  html body .gw-group .gw-row{display:grid!important;grid-template-columns:40px minmax(0,1fr) 22px!important;justify-items:stretch!important;align-items:center!important;gap:12px!important;padding:12px 6px!important;border-radius:0!important;border-top:1px solid var(--fv-line)!important;background:transparent!important;width:100%}
+  html body .gw-group .gw-row:first-child{border-top:0!important}
+  html body .gw-group .gw-row:hover{transform:none}
+  html body .gw-group .gw-row .gw-ico{width:40px!important;height:40px!important}
+  html body .gw-group .gw-row .gw-txt small{display:block!important;font-size:12.5px!important;color:var(--fv-ink2)!important;margin-top:2px}
+  html body .gw-group .gw-row .gw-go{display:block!important;color:#b9b2a6!important}
+}
 /* ---------- Numbers band: plain, big, firm ---------- */
 .stats-band{border-top:1px solid var(--fv-line);border-bottom:1px solid var(--fv-line)}
 .stats-row>div{background:none!important;box-shadow:none!important;border:0!important;border-left:1px solid var(--fv-line)!important;border-radius:0!important;padding:10px 24px!important;transform:none!important}
@@ -3340,11 +3360,32 @@ html body #topnav a.nav-cta,html body #topnav.scrolled a.nav-cta,html body nav#t
 .stats-row .sl{color:var(--fv-ink)!important;font-weight:700!important}.stats-row .sl span{color:var(--fv-ink2)!important;font-weight:400!important}
 @media (max-width:760px){.stats-row>div{border-left:0!important;border-top:1px solid var(--fv-line)!important;padding:14px 6px!important}.stats-row>div:nth-child(-n+2){border-top:0!important}}
 /* ---------- How it works ---------- */
-#how .how-flow-card{background:#fff!important;box-shadow:none!important;border:1px solid var(--fv-line)!important;padding-left:96px!important}
-#how .how-flow-card::before{display:none}
-#how .how-flow-num{background:none!important;box-shadow:none!important;color:var(--hc)!important;font:800 44px/1 var(--fv-head)!important;width:auto!important;left:24px!important;top:18px!important}
-#how .how-flow-card h4{font-family:var(--fv-head)!important;font-weight:700!important;font-size:19px!important}
-#how .how-photo{box-shadow:none!important}
+#how{overflow-x:clip}
+#how .how-flow-card h4,#how .how-flow-card p{padding-left:0!important;padding-right:0!important}
+#how .how-flow{position:relative;display:flex!important;flex-direction:column;gap:14px!important;padding-left:0!important}
+#how .how-flow::before{content:"";position:absolute;left:37px;top:30px;bottom:30px;width:4px;border-radius:4px;background:var(--fv-line);z-index:0}
+#how .how-flow::after{content:"";position:absolute;left:37px;top:30px;bottom:30px;width:4px;border-radius:4px;background:linear-gradient(180deg,var(--fv-leaf),#2f7fb3 35%,var(--fv-tomato) 70%,#8a55b8);transform-origin:top;transform:scaleY(var(--fv-p,1));z-index:0;transition:transform .15s linear}
+#how .how-flow-card{position:relative;z-index:1;background:#fff!important;box-shadow:0 1px 0 var(--fv-line)!important;border:1px solid var(--fv-line)!important;border-radius:20px!important;padding:20px 22px 20px 84px!important;display:block!important;margin:0!important}
+#how .how-flow-card::before{display:none!important}
+#how .how-flow-card::after{display:none!important;content:none!important}
+#how .how-flow-num{position:absolute!important;left:16px!important;top:18px!important;width:46px!important;height:46px!important;border-radius:50%!important;display:grid!important;place-items:center;background:var(--hc)!important;color:#fff!important;font:800 21px/1 var(--fv-head)!important;box-shadow:0 0 0 6px #fff,0 8px 18px rgba(0,0,0,.14)!important;margin:0!important}
+#how .how-flow-card h4{font:800 20px/1.2 var(--fv-head)!important;letter-spacing:-.015em;color:var(--fv-ink)!important;margin:2px 0 6px!important}
+#how .how-flow-card p{color:var(--fv-ink2)!important;font-size:15px!important;line-height:1.55!important;margin:0!important}
+#how .how-flow-card:hover{border-color:var(--hc)!important}
+#how .how-photo{box-shadow:none!important;border-radius:24px!important}
+/* motion: cards slide in from the right, badges pop */
+#how .how-flow-card.fv-rise{transform:translateX(40px)}
+#how .how-flow-card.fv-rise.fv-in{transform:none}
+#how .how-flow-card.fv-rise .how-flow-num{transform:scale(.2);opacity:0;transition:transform .55s cubic-bezier(.3,1.6,.5,1) .25s,opacity .3s .25s}
+#how .how-flow-card.fv-rise.fv-in .how-flow-num{transform:scale(1);opacity:1}
+@media (max-width:760px){
+  #how .how-flow-card{padding:18px 16px 18px 72px!important;border-radius:18px!important}
+  #how .how-flow-num{left:12px!important;top:16px!important;width:42px!important;height:42px!important;font-size:19px!important}
+  #how .how-flow::before,#how .how-flow::after{left:33px}
+  #how .how-flow-card h4{font-size:18px!important}
+  #how .how-flow-card p{font-size:14.5px!important}
+}
+@media (prefers-reduced-motion:reduce){#how .how-flow::after{transform:none}#how .how-flow-card .how-flow-num{transform:none!important;opacity:1!important}}
 /* ---------- Phone showcase ---------- */
 #b360-launch .b3l-copy h2{-webkit-text-fill-color:currentColor!important;background:none!important}
 #b360-launch .b3l-btn{background:var(--fv-tomato)!important;border-color:var(--fv-tomato)!important}
@@ -3392,7 +3433,7 @@ html body #topnav a.nav-cta,html body #topnav.scrolled a.nav-cta,html body nav#t
 body>section .btn{box-shadow:none!important}
 body>section .btn-g,body>section .btn-w{background:var(--fv-ink)!important;color:#fff!important;border-color:var(--fv-ink)!important}
 /* ---------- Footer: ink, not green ---------- */
-body>footer{background:#16201a!important}
+body>footer{background:#16201a!important;overflow-x:clip}
 /* ---------- Motion ---------- */
 .fv-rise{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
 .fv-rise.fv-in{opacity:1;transform:none}
@@ -3418,7 +3459,7 @@ body>footer{background:#16201a!important}
     if (reduce || !('IntersectionObserver' in window)) return;
     // headings, cards and photos come up as you scroll
     var rise = 'body>section .sec-head,body>section .gw-head,body>section .b3s-head,body>section .st-head,.gw-hero,.gw-group,.how-flow-card,.pcard,.b3s-card,.stats-row>div,.b3l-copy,.b3l-chart,.st-marquee,.fq-item';
-    var wipe = '.how-photo,.faq-photo,.gw-group-top,.b3l-phone';
+    var wipe = '.how-photo,.faq-photo';
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('fv-in'); io.unobserve(e.target); } }); }, { threshold:.12, rootMargin:'0px 0px -6% 0px' });
     function prep(sel, cls){ document.querySelectorAll(sel).forEach(function(el){
       if (el.closest('#b360') || el.getBoundingClientRect().top < innerHeight * .9) return;
@@ -3429,12 +3470,70 @@ body>footer{background:#16201a!important}
     // gentle depth: food crops drift at different speeds while scrolling
     var movers = [].slice.call(document.querySelectorAll('[data-fv-speed]')), ticking = false;
     function move(){ ticking = false; var y = window.pageYOffset, small = innerWidth < 900; movers.forEach(function(m){ if (small) { m.style.transform = ''; return; } var r = m.getBoundingClientRect(); if (r.bottom < -200 || r.top > innerHeight + 200) return; m.style.transform = 'translate3d(0,' + (y * parseFloat(m.getAttribute('data-fv-speed')) * (m.classList.contains('fv-deco') ? .4 : 1)).toFixed(1) + 'px,0)'; }); }
-    window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(move); } }, { passive:true });
+    var flow = document.querySelector('#how .how-flow');
+    function howLine(){ if (!flow) return; var r = flow.getBoundingClientRect(), p = (innerHeight * .75 - r.top) / Math.max(1, r.height); flow.style.setProperty('--fv-p', Math.max(0, Math.min(1, p)).toFixed(3)); }
+    howLine();
+    window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(function(){ move(); howLine(); }); } }, { passive:true });
     setInterval(function(){ movers = [].slice.call(document.querySelectorAll('[data-fv-speed]')); }, 2000);
   });
 })();
 </script>
 <!-- B360:FV:END -->
+<!-- B360:PWA:START -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bulamu360">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<style id="b360-pwa">
+.b3-app{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;display:flex;align-items:center;gap:12px;max-width:460px;margin:0 auto;background:#fff;color:#16201a;border:1px solid #ece7df;border-radius:18px;padding:12px 12px 12px 14px;box-shadow:0 18px 44px rgba(20,24,22,.18);font:500 14px/1.35 'DM Sans',system-ui,sans-serif;transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.b3-app.show{transform:none}
+.b3-app img{width:44px;height:44px;border-radius:12px;flex:none;box-shadow:0 0 0 1px #ece7df}
+.b3-app b{display:block;font:800 15.5px 'Bricolage Grotesque','DM Sans',sans-serif;letter-spacing:-.01em}
+.b3-app small{color:#4b5650;font-size:12.5px}
+.b3-app .b3-app-txt{flex:1;min-width:0}
+.b3-app .b3-app-go{border:0;border-radius:999px;background:#e0452b;color:#fff;font:700 14px 'DM Sans',sans-serif;padding:10px 16px;cursor:pointer;white-space:nowrap}
+.b3-app .b3-app-x{border:0;background:none;color:#8a918c;font-size:18px;line-height:1;padding:6px;cursor:pointer}
+.b3-app-ios{display:none;margin-top:4px;color:#4b5650;font-size:12.5px}
+.b3-app.ios .b3-app-ios{display:block}.b3-app.ios .b3-app-go{display:none}
+.b3-app-link{display:none}
+.b3-can-install .b3-app-link{display:inline-flex}
+@media (prefers-reduced-motion:reduce){.b3-app{transition:none}}
+</style>
+<script>
+(function(){
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    window.addEventListener('load', function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); });
+  }
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone;
+  if (standalone) return;
+  var KEY = 'b360.appbar.dismissed', deferred = null, bar = null;
+  function dismissed(){ try { return +localStorage.getItem(KEY) > Date.now(); } catch (e) { return false; } }
+  function dismiss(){ try { localStorage.setItem(KEY, String(Date.now() + 7 * 864e5)); } catch (e) {} if (bar) bar.classList.remove('show'); }
+  var ua = navigator.userAgent || '', isIOS = /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && 'ontouchend' in document), isSafari = /safari/i.test(ua) && !/crios|fxios|edgios/i.test(ua);
+  function build(ios){
+    if (bar) return bar;
+    bar = document.createElement('div'); bar.className = 'b3-app' + (ios ? ' ios' : ''); bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Install the Bulamu360 app');
+    bar.innerHTML = '<img src="/favicon-192.png" alt="" width="44" height="44"><div class="b3-app-txt"><b>Get the Bulamu360 app</b><small>Your plan and food diary on your home screen.</small><div class="b3-app-ios">Tap <b style="display:inline;font:inherit;font-weight:700">Share</b> \u2191 then <b style="display:inline;font:inherit;font-weight:700">Add to Home Screen</b>.</div></div><button type="button" class="b3-app-go">Install</button><button type="button" class="b3-app-x" aria-label="Not now">\u2715</button>';
+    document.body.appendChild(bar);
+    bar.querySelector('.b3-app-x').onclick = dismiss;
+    bar.querySelector('.b3-app-go').onclick = install;
+    return bar;
+  }
+  function install(){
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function(){ deferred = null; if (bar) bar.classList.remove('show'); document.documentElement.classList.remove('b3-can-install'); });
+  }
+  window.B360InstallApp = function(){ if (deferred) install(); else if (isIOS) { build(true); setTimeout(function(){ bar.classList.add('show'); }, 30); } };
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault(); deferred = e; document.documentElement.classList.add('b3-can-install');
+    if (!dismissed()) setTimeout(function(){ build(false); bar.classList.add('show'); }, 6000);
+  });
+  window.addEventListener('appinstalled', function(){ deferred = null; if (bar) bar.classList.remove('show'); });
+  if (isIOS && isSafari && !dismissed()) window.addEventListener('load', function(){ setTimeout(function(){ build(true); bar.classList.add('show'); }, 6000); });
+})();
+</script>
+<!-- B360:PWA:END -->
 </head>
 <body>
 
@@ -5305,6 +5404,7 @@ body>footer{background:#16201a!important}
     <div class="foot-bottom">
       <p class="foot-copy">© 2026 Bulamu360 by Breyer Naula. All rights reserved. Nutrition guidance, not medical treatment.</p>
       <span class="foot-tag">Your personal nutrition coach, anytime. ✦</span>
+<a class="b3-app-link b3-credit" href="#install" onclick="event.preventDefault();window.B360InstallApp&&B360InstallApp()">Install the <b>Bulamu360 app</b></a>
 <!-- B360:CREDIT:START -->
       <a class="b3-credit" href="https://abdulfatahkatwesigye.github.io/" target="_blank" rel="noopener">Supported by <b>Imaara Labs Ltd</b></a>
 <!-- B360:CREDIT:END -->
