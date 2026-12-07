@@ -3534,6 +3534,143 @@ body>footer{background:#16201a!important;overflow-x:clip}
 })();
 </script>
 <!-- B360:PWA:END -->
+<!-- B360:TABLE:START -->
+<style id="b360-table">
+:root{--tb-dark:#1c1814;--tb-dark2:#26211b;--tb-cream:#f6efe4;--tb-linen:#f3ece1;--tb-wood:#6b4428}
+/* ---------- Section rhythm: dark / linen / white, never green ---------- */
+html body #hero{background:#fff!important;background-image:none!important}
+.stats-band,#unlock-sec{background:var(--tb-dark)!important}
+#how,#pricing,#payment,#testimonials{background:var(--tb-linen)!important}
+#personalised-gateways.gw,#b360-launch,#subscriptions.b3s,#faq,#bmi-tool{background:#fff!important}
+/* dark sections: light text */
+.stats-band .stats-row>div{border-color:rgba(255,255,255,.12)!important}
+.stats-band .stats-row .sv{color:var(--tb-cream)!important}
+.stats-band .stats-row>div:nth-child(2) .sv{color:#ff7a5c!important}.stats-band .stats-row>div:nth-child(3) .sv{color:#7fd39b!important}.stats-band .stats-row>div:nth-child(4) .sv{color:var(--fv-turmeric)!important}
+.stats-band .stats-row .sl{color:var(--tb-cream)!important}.stats-band .stats-row .sl span{color:rgba(246,239,228,.65)!important}
+html body #unlock-sec .sec-title,html body #unlock-sec .sec-title{color:var(--tb-cream)!important;-webkit-text-fill-color:var(--tb-cream)!important}
+#unlock-sec .sec-sub{color:rgba(246,239,228,.75)!important}
+#unlock-sec .eyebrow{color:#ff7a5c!important}
+#unlock-sec .co-card{background:#fff!important}
+/* ---------- Tighter spacing: no big empty bands ---------- */
+html body>section:not(#hero):not(.lux-gallery-cta),html body #subscriptions.b3s{padding-top:72px!important;padding-bottom:72px!important}
+.stats-band{padding:40px 0!important}
+html body>section .sec-head,#personalised-gateways .gw-head,.b3s-head,.st-head{margin-bottom:28px!important}
+#bmi-tool.assessment-collapsed{padding-top:48px!important;padding-bottom:48px!important}
+@media (max-width:760px){
+  html body>section:not(#hero):not(.lux-gallery-cta),html body #subscriptions.b3s{padding-top:44px!important;padding-bottom:44px!important}
+  .stats-band{padding:20px 0!important}
+  html body>section .sec-head,#personalised-gateways .gw-head,.b3s-head,.st-head{margin-bottom:18px!important}
+}
+/* floaters beside headings removed: they covered words */
+.fv-deco{display:none!important}
+#personalised-gateways .gw-head{padding-right:0!important}
+/* ---------- Hero stays white ---------- */
+html body #hero .hero-grid{gap:24px!important;padding-top:118px!important;padding-bottom:56px!important;align-items:center}
+html body #hero .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)!important}
+/* ---------- The turning table ---------- */
+.tb-art{position:relative;display:flex;flex-direction:column;gap:12px;min-width:0}
+.tb-stage{position:relative;height:clamp(440px,64vh,580px)}
+.tb-table{position:absolute;right:-20%;top:0;height:100%;aspect-ratio:1;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.tb-table.dragging{cursor:grabbing}
+.tb-wood{position:absolute;inset:0;border-radius:50%;transform:rotate(var(--tb-a,0deg));transition:transform .9s cubic-bezier(.22,.9,.25,1);
+  background:
+    radial-gradient(circle at 50% 50%,#3d2615 0 2.2%,#5c3a21 2.4% 3.2%,transparent 3.4%),
+    radial-gradient(circle at 50% 50%,transparent 0 30%,rgba(0,0,0,.18) 30.4% 31%,transparent 31.4%),
+    radial-gradient(circle at 35% 30%,rgba(255,220,180,.16),transparent 55%),
+    repeating-radial-gradient(circle at 50% 50%,#6b4428 0 5px,#5f3c23 6px 11px,#734a2c 12px 15px,#664127 16px 22px);
+  box-shadow:0 50px 90px rgba(0,0,0,.55),inset 0 0 0 10px #4f311c,inset 0 0 60px rgba(0,0,0,.35)}
+.tb-table.dragging .tb-wood{transition:none}
+.tb-plate{position:absolute;left:50%;top:50%;width:27%;aspect-ratio:1;margin:-13.5% 0 0 -13.5%;border-radius:50%;background:#f4efe6;
+  transform:rotate(calc(var(--i) * 60deg)) translateY(-136%) rotate(calc(var(--i) * -60deg - var(--tb-a,0deg)));transition:transform .9s cubic-bezier(.22,.9,.25,1),filter .5s;
+  box-shadow:0 18px 30px rgba(0,0,0,.45),inset 0 0 0 1px rgba(0,0,0,.06);filter:saturate(.85) brightness(.82)}
+.tb-table.dragging .tb-plate{transition:filter .5s}
+.tb-plate.on{filter:none}
+.tb-food{position:absolute;inset:9%;border-radius:50%;background-repeat:no-repeat;box-shadow:inset 0 2px 8px rgba(0,0,0,.25)}
+.tb-card{position:relative;z-index:2;max-width:460px;background:rgba(28,24,20,.82);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:20px 20px 16px;color:var(--tb-cream);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.tb-step{display:flex;justify-content:space-between;align-items:center;gap:10px;font:700 11px/1.3 var(--fv-body);letter-spacing:.12em;text-transform:uppercase;color:#ff8a6b}
+.tb-dots{display:flex;gap:4px}.tb-dots i{width:14px;height:3px;border-radius:2px;background:rgba(255,255,255,.2);transition:background .3s,width .3s}.tb-dots i.on{background:#ff8a6b;width:22px}
+.tb-dish{font:800 28px/1.08 var(--fv-head);letter-spacing:-.02em;margin:12px 0 8px;color:var(--tb-cream)}
+.tb-dish em{font-style:normal;color:var(--fv-turmeric)}
+.tb-card p{margin:0 0 12px;color:rgba(246,239,228,.75);font-size:14.5px;line-height:1.5}
+.tb-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tb-tags span{font:600 12px var(--fv-body);padding:5px 10px;border-radius:999px;border:1px solid rgba(246,239,228,.28);color:var(--tb-cream)}
+.tb-ctrl{display:flex;align-items:center;gap:8px;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}
+.tb-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(246,239,228,.35);background:transparent;color:var(--tb-cream);font-size:16px;cursor:pointer;transition:background .2s,color .2s}
+.tb-btn:hover,.tb-btn:focus-visible{background:var(--tb-cream);color:var(--tb-dark)}
+.tb-hint{font-size:12px;color:rgba(246,239,228,.6);margin-left:4px}
+.tb-swap{animation:tbIn .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes tbIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (max-width:899px){
+  html body #hero .hero-grid{grid-template-columns:1fr!important;padding:84px 20px 0!important;gap:0!important}
+  .tb-art{order:2;display:block;margin:22px -20px 0;padding:0 16px 28px;overflow:hidden}
+  .tb-stage{height:min(66vw,330px);overflow:hidden}
+  .tb-table{position:relative;right:auto;top:auto;height:auto;transform:none;width:118vw;max-width:560px;margin:0;left:50%;translate:-50% 0}
+  .tb-card{max-width:none;margin:0 4px}
+  .tb-dish{font-size:24px}
+  .tb-hint{display:none}
+}
+/* ---------- Photo scene opens up as you scroll (transition as scroll) ---------- */
+.lux-gallery-cta{clip-path:inset(calc((1 - var(--tb-p,1)) * 9%) calc((1 - var(--tb-p,1)) * 7%) round calc((1 - var(--tb-p,1)) * 44px));will-change:clip-path}
+.lux-gallery-cta .wrap{transform:translateY(calc((1 - var(--tb-p,1)) * 40px));opacity:calc(.3 + var(--tb-p,1) * .7)}
+@media (prefers-reduced-motion:reduce){.tb-wood,.tb-plate{transition:none}.lux-gallery-cta{clip-path:none}.lux-gallery-cta .wrap{transform:none;opacity:1}.tb-swap{animation:none}}
+</style>
+<script>
+(function(){
+  var DISHES = [{"meal":"Breakfast","a":"Millet porridge,","b":"banana &amp; chia","d":"Warm, filling and gentle on blood sugar.","tags":["Local","Fibre","15 min"]},{"meal":"Mid-morning","a":"Pawpaw","b":"with fresh mint","d":"Sweet, juicy and rich in vitamin C.","tags":["Fruit","Vitamin C","2 min"]},{"meal":"Lunch","a":"Matooke,","b":"beans &amp; greens","d":"Measured starch, plant protein and dark greens on one plate.","tags":["Local","Protein","Iron"]},{"meal":"Afternoon","a":"Avocado","b":"&amp; tomato","d":"Healthy fats that keep you full until dinner.","tags":["Healthy fats","Potassium","5 min"]},{"meal":"Dinner","a":"Garden greens","b":"soup","d":"Light, warm and packed with vegetables.","tags":["Light","Fibre","25 min"]},{"meal":"Evening","a":"Yoghurt with","b":"banana &amp; kiwi","d":"Calcium and protein for a calm finish to the day.","tags":["Calcium","Protein","3 min"]}];
+  function ready(fn){ if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  ready(function(){
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var table = document.querySelector('.tb-table'), wood = document.querySelector('.tb-wood'); if (!table) return;
+    var plates = [].slice.call(table.querySelectorAll('.tb-plate')), dots = [].slice.call(document.querySelectorAll('.tb-dots i'));
+    var card = document.querySelector('.tb-card'), N = DISHES.length, step = 360 / N, angle = 0, current = -1, lastUser = 0;
+    // The dish in front: left edge of the table on wide screens, top on phones.
+    function front(){ return innerWidth < 900 ? 0 : 270; }
+    function idxFor(a){ return ((Math.round((front() - a) / step) % N) + N) % N; }
+    function show(i, quiet){
+      if (i === current) return; current = i; var d = DISHES[i];
+      plates.forEach(function(p, k){ p.classList.toggle('on', k === i); });
+      dots.forEach(function(p, k){ p.classList.toggle('on', k === i); });
+      card.querySelector('[data-tb-meal]').textContent = 'Example day · Meal ' + (i + 1) + ' of ' + N + ' · ' + d.meal;
+      card.querySelector('[data-tb-dish]').innerHTML = d.a + ' <em>' + d.b + '</em>';
+      card.querySelector('[data-tb-desc]').textContent = d.d;
+      card.querySelector('[data-tb-tags]').innerHTML = d.tags.map(function(t){ return '<span>' + t + '</span>'; }).join('');
+      if (!quiet && !reduce) { card.classList.remove('tb-swap'); void card.offsetWidth; card.classList.add('tb-swap'); }
+    }
+    function setAngle(a, snap){ angle = a; if (snap) angle = Math.round((angle - front()) / step) * step + front(); table.style.setProperty('--tb-a', angle + 'deg'); show(idxFor(angle)); }
+    function go(dir){ lastUser = Date.now(); setAngle(Math.round((angle - front()) / step) * step + front() - dir * step); }
+    setAngle(front(), true); show(idxFor(angle), true);
+    card.querySelector('[data-tb-next]').onclick = function(){ go(1); };
+    card.querySelector('[data-tb-prev]').onclick = function(){ go(-1); };
+    // drag to turn (mouse, pen, and sideways swipes on touch)
+    var drag = null;
+    function ang(e){ var r = table.getBoundingClientRect(); return Math.atan2(e.clientY - (r.top + r.height / 2), e.clientX - (r.left + r.width / 2)) * 180 / Math.PI; }
+    table.addEventListener('pointerdown', function(e){ drag = { a0: ang(e), start: angle, x: e.clientX, y: e.clientY, id: e.pointerId, live: e.pointerType === 'mouse' }; if (drag.live) { table.setPointerCapture(e.pointerId); table.classList.add('dragging'); } });
+    table.addEventListener('pointermove', function(e){
+      if (!drag) return;
+      if (!drag.live) { if (Math.abs(e.clientX - drag.x) > 12 && Math.abs(e.clientX - drag.x) > Math.abs(e.clientY - drag.y)) { drag.live = true; table.setPointerCapture(e.pointerId); table.classList.add('dragging'); } else return; }
+      var d = ang(e) - drag.a0; if (d > 180) d -= 360; if (d < -180) d += 360;
+      lastUser = Date.now(); setAngle(drag.start + d);
+    });
+    function end(){ if (!drag) return; var was = drag.live; drag = null; table.classList.remove('dragging'); if (was) setAngle(angle, true); }
+    table.addEventListener('pointerup', end); table.addEventListener('pointercancel', end);
+    // scroll over the table turns it (one meal per flick), the page scrolls normally elsewhere
+    var wheelLock = 0;
+    table.addEventListener('wheel', function(e){
+      if (Math.abs(e.deltaY) < 4 && Math.abs(e.deltaX) < 4) return;
+      e.preventDefault(); var now = Date.now(); if (now < wheelLock) return; wheelLock = now + 450;
+      go((e.deltaY || e.deltaX) > 0 ? 1 : -1);
+    }, { passive:false });
+    // turns on its own when nobody is touching it
+    if (!reduce) setInterval(function(){ if (Date.now() - lastUser > 9000 && !document.hidden && table.getBoundingClientRect().bottom > 0 && table.getBoundingClientRect().top < innerHeight) go(1), lastUser = 0; }, 4200);
+    window.addEventListener('resize', function(){ setAngle(angle, true); });
+    // photo scene opens up as it scrolls into view
+    var scene = document.querySelector('.lux-gallery-cta');
+    function sceneP(){ if (!scene || reduce) return; var r = scene.getBoundingClientRect(); var p = (innerHeight - r.top) / (innerHeight * .75); scene.style.setProperty('--tb-p', Math.max(0, Math.min(1, p)).toFixed(3)); }
+    var tick = false; window.addEventListener('scroll', function(){ if (!tick) { tick = true; requestAnimationFrame(function(){ tick = false; sceneP(); }); } }, { passive:true }); sceneP();
+  });
+})();
+</script>
+<!-- B360:TABLE:END -->
 </head>
 <body>
 
@@ -3701,18 +3838,20 @@ body>footer{background:#16201a!important;overflow-x:clip}
         <span>Plans for individuals and families</span>
       </div>
     </div>
-<!-- B360:FVHERO:START -->
-    <div class="fv-hero-art" aria-hidden="true">
-      <div class="fv-plate" data-fv-speed="-0.06"><div class="fv-plate-img" style="background-image:url(assets/bulamu360/optimized/cta-green-table.jpg);background-size:348% auto;background-position:89.9% 72.7%"></div></div>
-      <span class="fv-st fv-st-1" data-fv-speed="-0.18" style="background-image:url(assets/bulamu360/optimized/template-breakfast.jpg);background-size:243% auto;background-position:100% 7.1%"></span>
-      <span class="fv-st fv-st-2" data-fv-speed="-0.28" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:409% auto;background-position:77.2% 8%"></span>
-      <span class="fv-st fv-st-3" data-fv-speed="-0.12" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:346% auto;background-position:98.4% 45.4%"></span>
-      <span class="fv-st fv-st-4" data-fv-speed="-0.22" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:250% auto;background-position:98% 85.7%"></span>
-      <span class="fv-st fv-st-5" data-fv-speed="-0.32" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:360% auto;background-position:0% 53.3%"></span>
-      <span class="fv-note fv-note-1">Garden greens soup</span>
-      <span class="fv-note fv-note-2">Planned around <b>your</b> body</span>
+<!-- B360:TBLHERO:START -->
+    <div class="tb-art">
+      <div class="tb-stage"><div class="tb-table" role="img" aria-label="A wooden table with an example day of Ugandan meals. Drag or scroll to turn it.">
+        <div class="tb-wood"><span class="tb-plate" style="--i:0"><span class="tb-food" style="background-image:url(assets/bulamu360/optimized/template-breakfast.jpg);background-size:257% auto;background-position:2.7% 62.5%"></span></span><span class="tb-plate" style="--i:1"><span class="tb-food" style="background-image:url(assets/bulamu360/optimized/template-breakfast.jpg);background-size:243% auto;background-position:100% 7.1%"></span></span><span class="tb-plate" style="--i:2"><span class="tb-food" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:250% auto;background-position:98% 85.7%"></span></span><span class="tb-plate" style="--i:3"><span class="tb-food" style="background-image:url(assets/bulamu360/optimized/template-local-foods.jpg);background-size:409% auto;background-position:77.2% 8%"></span></span><span class="tb-plate" style="--i:4"><span class="tb-food" style="background-image:url(assets/bulamu360/optimized/cta-green-table.jpg);background-size:348% auto;background-position:89.9% 72.7%"></span></span><span class="tb-plate" style="--i:5"><span class="tb-food" style="background-image:url(assets/bulamu360/optimized/template-breakfast.jpg);background-size:257% auto;background-position:10.9% 15.5%"></span></span></div>
+      </div></div>
+      <div class="tb-card" aria-live="polite">
+        <div class="tb-step"><span data-tb-meal>Example day · Meal 1 of 6 · Breakfast</span><span class="tb-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <div class="tb-dish" data-tb-dish>Millet porridge, <em>banana &amp; chia</em></div>
+        <p data-tb-desc>Warm, filling and gentle on blood sugar.</p>
+        <div class="tb-tags" data-tb-tags></div>
+        <div class="tb-ctrl"><button type="button" class="tb-btn" data-tb-prev aria-label="Previous meal">&#8592;</button><button type="button" class="tb-btn" data-tb-next aria-label="Next meal">&#8594;</button><span class="tb-hint">Scroll or drag the table to turn it</span></div>
+      </div>
     </div>
-<!-- B360:FVHERO:END -->
+<!-- B360:TBLHERO:END -->
     <div class="hero-vis">
       <div class="hv hv-main">
         <div class="hv-main-top">🥗</div>
